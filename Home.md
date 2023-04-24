@@ -8,4 +8,5 @@ Welcome to the Cheetah-Software wiki!
 
 (3)安装lcm-gen:sudo apt install liblcm-bin
 
-(3)安装下载lcm https://github.com/lcm-proj/lcm/releases
+(3)安装下载lcm https://github.com/lcm-proj/lcm/releases   https://lcm-proj.github.io/lcm/content/build-instructions.html#build-instructions
+   
