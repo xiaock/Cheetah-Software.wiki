@@ -12,3 +12,11 @@ Welcome to the Cheetah-Software wiki!
    
 
 (4)eng下载和安装https://eigen.tuxfamily.org/index.php?title=Main_Page
+
+(5)fatal error: GL/glut.h: 没有那个文件或目录
+
+sudo apt install -y freeglut3-dev
+
+(6)error: ‘ioctl’ was not declared in this scope
+
+https://blog.csdn.net/SunPengMSE/article/details/119893647
