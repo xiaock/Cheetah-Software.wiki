@@ -10,3 +10,5 @@ Welcome to the Cheetah-Software wiki!
 
 (3)安装下载lcm https://github.com/lcm-proj/lcm/releases   https://lcm-proj.github.io/lcm/content/build-instructions.html#build-instructions
    
+
+(4)eng下载和安装https://eigen.tuxfamily.org/index.php?title=Main_Page
